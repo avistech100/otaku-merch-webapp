@@ -1,3 +1,4 @@
+![CI](https://github.com/avistech100/otaku-merch-webapp/actions/workflows/ci.yml/badge.svg)
 # Otaku Merch 🚀
 
 A premium, responsive e-commerce marketplace for Web3 and Anime-themed clothing. Built with React, TypeScript, and Tailwind CSS.
