@@ -48,6 +48,7 @@ A premium, responsive e-commerce marketplace for Web3 and Anime-themed clothing.
    ```bash
    npm run dev
    ```
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/21ed201c-8007-4f30-89ad-2b34d7065b88" />
 
 ## 📂 Project Structure
 
